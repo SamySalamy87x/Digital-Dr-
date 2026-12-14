@@ -67,6 +67,22 @@ pytest --cov=digital_dr
 | Validation | Basic schema validation | Stricter validation + audit logging |
 | Delivery | CLI + REST API + CI checks | Deployment automation + staging environment |
 
+## Collaboration
+
+Collaborators are welcome to discuss and develop the project's longer-term goals:
+
+- **AI:** Research a medical assistant and medical image analysis, with clinical safety and evaluation in mind.
+- **Blockchain:** Explore secure patient data management and access.
+- **Telemedicine:** Explore infrastructure for virtual consultations and patient-doctor interactions.
+- **UI/UX:** Design accessible interfaces for patients and medical professionals.
+
+These are areas for future work, not features of the current prototype. To get involved,
+comment on the [collaboration issue](https://github.com/SamySalamy87x/Digital-Dr-/issues/1)
+with your interests or open an issue to propose a focused contribution. For code changes,
+run `ruff check .` and `pytest --cov=digital_dr` before submitting a pull request.
+Use only synthetic data: the current API has no authentication and is not suitable for
+real patient information. See [SECURITY.md](SECURITY.md) for security guidance.
+
 ## Disclaimer
 
 Digital Dr. is for educational use only and does not provide medical advice.
